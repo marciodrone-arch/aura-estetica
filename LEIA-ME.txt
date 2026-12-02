@@ -1,0 +1,7 @@
+AURA ESTÉTICA — SITE DEMONSTRATIVO
+1. Abra index.html no navegador para visualizar.
+2. Antes de publicar para um cliente, substitua marca, textos, imagens, endereço, serviços e contatos.
+3. No arquivo script.js, substitua 5541999999999 pelo WhatsApp oficial no formato 55 + DDD + número.
+4. As imagens e fontes deste protótipo são carregadas de serviços externos; mantenha conexão com a internet.
+5. Este projeto é uma demonstração fictícia. Não representa uma clínica real e não deve ser apresentado como site já contratado por uma empresa.
+6. Para publicar na Hostinger: hPanel > Sites > Gerenciar > Gerenciador de arquivos > public_html; envie os três arquivos (index.html, styles.css, script.js).
